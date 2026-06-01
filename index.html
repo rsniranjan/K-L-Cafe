@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>K L Cafe</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+    background: #f8f5f2;
+    color: #333;
+}
+
+/* NAVBAR */
+nav {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 60px;
+    background: #3e2723;
+    color: white;
+}
+
+nav h1 {
+    font-size: 24px;
+}
+
+nav a {
+    color: white;
+    margin-left: 20px;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+/* HERO */
+.hero {
+    height: 90vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+                url(./img3.jpeg);
+    background-size: cover;
+    background-position: center;
+    color: white;
+    text-align: center;
+}
+
+.hero h2 {
+    font-size: 48px;
+}
+
+.hero p {
+    margin: 15px 0;
+    font-size: 20px;
+}
+
+.buttons {
+    margin-top: 20px;
+}
+
+.btn {
+    padding: 12px 25px;
+    border: none;
+    margin: 10px;
+    cursor: pointer;
+    font-size: 16px;
+    border-radius: 25px;
+    transition: 0.3s;
+}
+
+.menu-btn {
+    background: #ff7043;
+    color: white;
+}
+
+.bulk-btn {
+    background: transparent;
+    border: 2px solid white;
+    color: white;
+}
+
+.btn:hover {
+    opacity: 0.8;
+}
+
+/* ABOUT */
+.about {
+    padding: 60px;
+    text-align: center;
+}
+
+.about h2 {
+    margin-bottom: 20px;
+}
+
+/* HIGHLIGHTS */
+.highlights {
+    display: flex;
+    justify-content: space-around;
+    padding: 40px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background: white;
+    padding: 20px;
+    margin: 15px;
+    width: 250px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.card h3 {
+    margin-bottom: 10px;
+}
+
+/* FOOTER */
+footer {
+    background: #3e2723;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 30px;
+}
+</style>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav>
+    <h1>K L Cafe</h1>
+    <div>
+        <a href="#about">About</a>
+        <a href="menu.html">Menu</a>
+        <a href="#contact">Contact</a>
+    </div>
+</nav>
+
+<!-- HERO SECTION -->
+<section class="hero">
+    <h2>K L Cafe</h2>
+    <p>Where every sip feels like home ☕</p>
+
+    <div class="buttons">
+        <a href="menu.html">
+            <button class="btn menu-btn">Explore Our Menu</button>
+        </a>
+        <a href="bulk.html">
+            <button class="btn bulk-btn">Bulk Order</button>
+        </a>
+    </div>
+</section>
+
+<!-- ABOUT -->
+<section class="about" id="about">
+    <h2>About Us</h2>
+    <p>
+        Welcome to K L Cafe — your cozy corner for fresh coffee, tasty snacks, 
+        and good vibes. Whether it's a quick chai break or a long conversation 
+        with friends, we make every moment special.
+    </p>
+    <p>
+        Working Days: Monday to Saturday <br>
+        Timings: 4.00pm to 8.00pm
+    </p>
+</section>
+
+<!-- HIGHLIGHTS -->
+<section class="highlights">
+    <div class="card">
+        <h3>👨‍🍳 Chef’s Special</h3>
+        <p>Chef Special Snacks</p>
+    </div>
+    <div class="card">
+        <h3>🍽 Snacks</h3>
+        <p>Crispy and delicious bites like parippu vada.</p>
+    </div>
+
+    <div class="card">
+        <h3>🥤 Beverages</h3>
+        <p>Hot and cold drinks to refresh you.</p>
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer id="contact">
+    <p>📞 +91 XXXXX XXXXX</p>
+    <p>© 2026 K L Cafe. All rights reserved.</p>
+</footer>
+
+</body>
+</html>

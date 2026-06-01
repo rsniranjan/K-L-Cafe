@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bulk Order</title>
+
+<style>
+
+body {
+  margin: 0;
+  font-family: Arial;
+  background-image: url(./img2.jpg);
+  background-size: cover;
+  background-position: center;
+}
+
+/* TITLE */
+h1 {
+  text-align: center;
+  padding: 20px;
+  color: white;
+}
+
+/* FORM BOX */
+.form-box {
+  background: rgba(255,255,255,0.95);
+  width: 400px;
+  margin: auto;
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+/* GROUP */
+.form-group {
+  margin-bottom: 15px;
+}
+
+/* LABEL */
+label {
+  display: block;
+  margin-bottom: 5px;
+  font-weight: bold;
+}
+
+/* INPUTS */
+input, textarea {
+  width: 100%;
+  padding: 8px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+/* TEXTAREA */
+textarea {
+  resize: none;
+  height: 80px;
+}
+
+/* SNACK LIST */
+.snack-list {
+  margin-top: 10px;
+}
+
+.snack-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8px;
+}
+
+.snack-item label {
+  font-weight: normal;
+}
+
+.snack-item input {
+  width: 70px;
+}
+
+/* BUTTONS */
+.buttons {
+  text-align: center;
+  margin-top: 15px;
+}
+
+button {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 20px;
+  margin: 5px;
+  cursor: pointer;
+}
+
+.submit {
+  background: #C0392B;
+  color: white;
+}
+
+.clear {
+  background: #ccc;
+}
+
+.submit:hover {
+  background: #E65100;
+}
+
+</style>
+</head>
+
+<body>
+
+<h1>Bulk Order</h1>
+
+<div class="form-box">
+<form>
+
+  <div class="form-group">
+    <label>Name:</label>
+    <input type="text" name="name" placeholder="Enter Full Name" required>
+  </div>
+
+  <div class="form-group">
+    <label>Phone Number:</label>
+    <input type="tel" name="phone" placeholder="Enter Phone Number" required>
+  </div>
+
+  <div class="form-group">
+    <label>Date:</label>
+    <input type="date" name="date" required>
+  </div>
+
+  <div class="form-group">
+    <label>Pickup Time:</label>
+    <input type="time" name="time" required>
+  </div>
+
+  <!-- SNACK ORDER SECTION -->
+  <div class="form-group">
+    <label>Select Items & Quantity:</label>
+
+    <div class="snack-list">
+
+      <div class="snack-item">
+        <label>Aalo Bonda</label>
+        <input type="number" name="aalo_bonda" min="0" placeholder="0">
+      </div>
+
+      <div class="snack-item">
+        <label>Bread Pakoda</label>
+        <input type="number" name="bread_pakoda" min="0" placeholder="0">
+      </div>
+
+      <div class="snack-item">
+        <label>Onion Vada</label>
+        <input type="number" name="onion_vada" min="0" placeholder="0">
+      </div>
+
+      <div class="snack-item">
+        <label>Masala Vada</label>
+        <input type="number" name="masala_vada" min="0" placeholder="0">
+      </div>
+
+      <div class="snack-item">
+        <label>Urad Vada</label>
+        <input type="number" name="urad_vada" min="0" placeholder="0">
+      </div>
+
+      <div class="snack-item">
+        <label>Pazham Pori</label>
+        <input type="number" name="pazham_pori" min="0" placeholder="0">
+      </div>
+
+      <div class="snack-item">
+        <label>Sukhiyan</label>
+        <input type="number" name="pazham_pori" min="0" placeholder="0">
+      </div>
+
+      <div class="snack-item">
+        <label>Chicken Cutlet</label>
+        <input type="number" name="chicken_cutlet" min="0" placeholder="0">
+      </div>
+
+      <div class="snack-item">
+        <label>Pocket Shawarma</label>
+        <input type="number" name="shawarma" min="0" placeholder="0">
+      </div>
+
+      <div class="snack-item">
+        <label>Egg Bonda</label>
+        <input type="number" name="shawarma" min="0" placeholder="0">
+      </div>
+
+    </div>
+  </div>
+
+  <div class="form-group">
+    <label>Special Request:</label>
+    <textarea name="request"></textarea>
+  </div>
+
+  <div class="buttons">
+    <button type="submit" class="submit">Submit</button>
+    <button type="reset" class="clear">Clear</button>
+  </div>
+
+</form>
+</div>
+
+</body>
+</html>
